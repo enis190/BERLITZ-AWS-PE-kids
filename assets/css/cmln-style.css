@@ -5466,4 +5466,27 @@ form #form___telefono___prefijo1-3dea179a-7681-484f-b602-b05804566e69_5325 {
   }
 }
 
+/* ----- Header Kids: en mobile solo queda el boton del menu ----- */
+.header.header_kids {
+  height: 0;
+  padding: 0;
+  background: none;
+}
+
+.header.header_kids .btn-menu {
+  position: fixed;
+  top: 12px;
+  left: 12px;
+  right: auto;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background-color: #004FEF;
+  color: #ffffff;
+  font-size: 1.3rem;
+  line-height: 44px;
+  text-align: center;
+  cursor: pointer;
+}
+
 /*# sourceMappingURL=cmln-style.css.map */

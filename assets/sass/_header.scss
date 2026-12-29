@@ -187,3 +187,26 @@
 
 /* Extra large devices (large laptops and desktops, 1200px and up) */
 @media only screen and (min-width: 1200px) {}
+
+/* ----- Header Kids: en mobile solo queda el boton del menu ----- */
+.header.header_kids {
+  height: 0;
+  padding: 0;
+  background: none;
+}
+
+.header.header_kids .btn-menu {
+  position: fixed;
+  top: 12px;
+  left: 12px;
+  right: auto;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background-color: #004FEF;
+  color: #ffffff;
+  font-size: 1.3rem;
+  line-height: 44px;
+  text-align: center;
+  cursor: pointer;
+}
