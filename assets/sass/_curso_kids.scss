@@ -1,0 +1,179 @@
+/* ----- Curso Kids ----- */
+.seccion_curso.curso_kids {
+  padding: 60px 30px 50px;
+  background: #A84DF8;
+}
+
+.curso_kids .contenido {
+  display: grid;
+  grid-template-columns: minmax(0, 320px) minmax(0, 873px);
+  justify-content: space-between;
+  gap: 40px;
+  max-width: 1284px;
+  margin: 0 auto;
+}
+
+.curso_kids .marca .online {
+  width: 231px;
+  max-width: 100%;
+  margin: 37px 0 0 41px;
+}
+
+.curso_kids h2 {
+  margin: 0 0 24px;
+  color: #ffffff;
+  font-family: 'IBMPlexSans-Bold';
+  font-size: 24px;
+  line-height: 30px;
+}
+
+.curso_kids .tarjetas {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.curso_kids article {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 15px;
+  border-radius: 14px;
+  background-color: #ffffff;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, .15);
+}
+
+.curso_kids article img {
+  flex: none;
+  width: 133px;
+}
+
+.curso_kids article p {
+  margin: 5px 0 0;
+  color: #00287A;
+  font-family: 'IBMPlexSans-Regular';
+  font-size: 17px;
+  line-height: 24px;
+}
+
+.curso_kids article b {
+  font-family: 'IBMPlexSans-Bold';
+  font-weight: normal;
+}
+
+.curso_kids .cierre {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+  margin-top: 32px;
+}
+
+.curso_kids .cierre p {
+  margin: 0;
+  color: #ffffff;
+  font-family: 'IBMPlexSans-Regular';
+  font-size: 25px;
+  line-height: 30px;
+}
+
+.curso_kids .cierre strong {
+  display: block;
+  font-family: 'OpenSans-Bold';
+  font-weight: normal;
+  font-size: 98px;
+  line-height: 80px;
+}
+
+.curso_kids .cierre a {
+  flex: none;
+  width: 305px;
+  max-width: 100%;
+}
+
+@media (max-width: 1199px) {
+  .curso_kids .contenido {
+    grid-template-columns: minmax(0, 1fr);
+    max-width: 873px;
+  }
+
+  .curso_kids .marca {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+  }
+
+  .curso_kids .marca .logo {
+    width: 260px;
+  }
+
+  .curso_kids .marca .online {
+    margin: 0;
+  }
+}
+
+@media (max-width: 991px) {
+  .curso_kids .cierre strong {
+    font-size: 80px;
+    line-height: 70px;
+  }
+
+  .curso_kids .cierre a {
+    width: 260px;
+  }
+}
+
+@media (max-width: 767px) {
+  .seccion_curso.curso_kids {
+    padding: 45px 20px;
+  }
+
+  .curso_kids .marca {
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .curso_kids h2 {
+    text-align: center;
+  }
+
+  .curso_kids .tarjetas {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+
+  .curso_kids article {
+    align-items: center;
+    gap: 15px;
+  }
+
+  .curso_kids article img {
+    width: 110px;
+  }
+
+  .curso_kids article p {
+    margin: 0;
+    font-size: 16px;
+    line-height: 21px;
+  }
+
+  .curso_kids .cierre {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .curso_kids .cierre p {
+    font-size: 20px;
+    line-height: 26px;
+  }
+
+  .curso_kids .cierre strong {
+    font-size: 68px;
+    line-height: 62px;
+  }
+
+  .curso_kids .cierre a {
+    width: 280px;
+  }
+}

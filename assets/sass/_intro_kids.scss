@@ -1,0 +1,204 @@
+/* ----- Intro Kids (debajo del menu) -----
+   Las medidas en cqw son relativas al ancho de la nube */
+.seccion_intro_kids {
+  background-color: #B3ECFF;
+  padding: 0 30px 50px;
+  overflow: hidden;
+}
+
+.seccion_intro_kids .lienzo {
+  container-type: inline-size;
+  max-width: 1106px;
+  margin: 0 auto;
+}
+
+.seccion_intro_kids .nube {
+  position: relative;
+  height: 41.3cqw;
+  padding-top: 3.2cqw;
+  text-align: center;
+  color: #000F9F;
+  background: url(https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/img-nube-verde.png) center top / 100% 100% no-repeat;
+}
+
+.seccion_intro_kids b {
+  font-family: 'IBMPlexSans-Bold';
+  font-weight: normal;
+}
+
+.seccion_intro_kids i {
+  font-family: 'IBMPlexSans-MediumItalic';
+  font-style: normal;
+}
+
+.seccion_intro_kids .bajada {
+  margin: 0 0 2.3cqw;
+  color: inherit;
+  font-size: 2.75cqw;
+  line-height: 3.2cqw;
+}
+
+.seccion_intro_kids .titulo {
+  position: relative;
+  width: 56cqw;
+  margin: 0 auto;
+  color: inherit;
+  font-family: 'IBMPlexSans-Bold';
+  font-weight: normal;
+  font-size: 5.1cqw;
+  line-height: 5.2cqw;
+}
+
+.seccion_intro_kids .titulo .linea {
+  display: block;
+  white-space: nowrap;
+}
+
+.seccion_intro_kids .titulo mark {
+  position: relative;
+  z-index: 0;
+  padding: 0 .15em;
+  color: inherit;
+  background: none;
+}
+
+.seccion_intro_kids .titulo mark::before {
+  content: '';
+  position: absolute;
+  inset: .17em 0 .13em;
+  z-index: -1;
+  border-radius: .22em;
+  background-color: #FF69B0;
+  transform: rotate(-2deg);
+}
+
+.seccion_intro_kids .titulo .linea_inclinada {
+  font-family: 'IBMPlexSans-MediumItalic';
+  transform: rotate(-4deg);
+}
+
+.seccion_intro_kids .titulo .linea_final {
+  padding-right: 3cqw;
+  margin-top: -1cqw;
+  text-align: right;
+}
+
+.seccion_intro_kids .titulo .linea_final i {
+  font-family: 'IBMPlexSans-BoldItalic';
+  font-size: .75em;
+}
+
+.seccion_intro_kids .icono_celular,
+.seccion_intro_kids .icono_microfono {
+  position: absolute;
+  height: auto;
+}
+
+.seccion_intro_kids .icono_celular {
+  width: 7.4cqw;
+  left: 20cqw;
+  top: 20.8cqw;
+}
+
+.seccion_intro_kids .icono_microfono {
+  width: 12.3cqw;
+  left: 70cqw;
+  top: 14.2cqw;
+}
+
+.seccion_intro_kids .pico {
+  position: absolute;
+  left: 15.7cqw;
+  top: calc(100% - .9cqw);
+  width: 7cqw;
+  height: auto;
+}
+
+.seccion_intro_kids .cierre {
+  margin: 1.2cqw 1.6cqw 0 0;
+  text-align: right;
+  color: #00287A;
+  font-family: 'IBMPlexSans-Regular';
+  font-size: 2.8cqw;
+  line-height: 3.5cqw;
+}
+
+.seccion_intro_kids .solo_mob {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .seccion_intro_kids {
+    padding: 0 0 40px;
+  }
+
+  .seccion_intro_kids .solo_dsk {
+    display: none;
+  }
+
+  .seccion_intro_kids .solo_mob {
+    display: inline;
+  }
+
+  .seccion_intro_kids .nube {
+    height: auto;
+    padding: 11cqw 4cqw 21cqw;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 363 489' preserveAspectRatio='none'%3E%3Cpath d='M0 19 L310 1 Q346 0 363 20 V470 L0 489 Z' fill='%2303DFC3'/%3E%3C/svg%3E");
+  }
+
+  .seccion_intro_kids .bajada {
+    margin-bottom: 6.3cqw;
+    font-size: 5.6cqw;
+    line-height: 6.3cqw;
+  }
+
+  .seccion_intro_kids .titulo {
+    width: auto;
+    font-size: 10cqw;
+    line-height: 11cqw;
+  }
+
+  .seccion_intro_kids .titulo .linea {
+    display: inline;
+  }
+
+  .seccion_intro_kids .titulo .linea_inclinada {
+    display: block;
+    margin-top: 1.5cqw;
+    line-height: 10.4cqw;
+  }
+
+  .seccion_intro_kids .titulo .linea_final {
+    display: block;
+    margin-top: 0;
+    padding-right: 0;
+    text-align: center;
+  }
+
+  .seccion_intro_kids .icono_microfono {
+    width: 21.8cqw;
+    left: 2cqw;
+    top: 44.4cqw;
+    transform: rotate(-36deg);
+  }
+
+  .seccion_intro_kids .icono_celular {
+    width: 16.5cqw;
+    left: 80cqw;
+    top: 67.5cqw;
+    transform: rotate(25deg);
+  }
+
+  .seccion_intro_kids .pico {
+    left: 20cqw;
+    top: calc(100% - 2.8cqw);
+    width: 16.5cqw;
+  }
+
+  .seccion_intro_kids .cierre {
+    margin: 11cqw 5cqw 0;
+    text-align: center;
+    font-size: 5cqw;
+    line-height: 6.5cqw;
+  }
+}

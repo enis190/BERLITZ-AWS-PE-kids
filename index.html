@@ -32,7 +32,7 @@
     <link href="assets/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="assets/css/revolution/navigation.min.css">
     <link rel="stylesheet" href="assets/css/revolution/settings.min.css">
-    <link rel="stylesheet" href="assets/css/cmln-style.css?v=202601">
+    <link rel="stylesheet" href="assets/css/cmln-style.css?v=202605">
     <link rel="stylesheet" href="https://site-assets.fontawesome.com/releases/v6.5.1/css/all.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
@@ -139,7 +139,7 @@
                     <a href="javascript:click_section('metodo')" class="i_menu menu_5 ">Método Berlitz</a>
                 </div>
                 <div class="col-12 item ">
-                    <a href="javascript:click_section('seccion_sabias_que')" class="i_menu menu_6 ">Beneficios</a>
+                    <a href="javascript:click_section('seccion_intro_kids')" class="i_menu menu_6 ">Beneficios</a>
                 </div>
                 <div class="col-12 item ">
                     <a href="javascript:click_section('seccion_formulario')" class="i_menu menu_9 ">Registrate</a>
@@ -163,7 +163,11 @@
     <div class="banner_principal">
 
         <div class="fondo"
-            style="background-image: url(assets/img/DESK_4-8_pe.png); background-size: cover;padding-top: 800px">
+            style="background-image: url(https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/banner-kids-4-6.png); background-size: cover;padding-top: 800px; position: relative;">
+
+            <!-- Enlace que cubre todo el banner -->
+            <a href="javascript:click_section('seccion_formulario')" aria-label="Ir al formulario"
+                style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: 5;"></a>
 
             <div class="container">
                 <div class="row">
@@ -171,7 +175,7 @@
                         <div class="persona">
                             <a href="javascript:click_section('seccion_formulario')">
                                 <!-- <img src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/kids-teens-nino-4-8.png"  class="personas_dsk" style="max-width:435px;"> -->
-                                <img src="assets/img/MOB_4-8_pe.png"
+                                <img src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/banner-mob-kids.png"
                                     class="personas_mob" alt="">
                             </a>
                         </div>
@@ -220,12 +224,12 @@
         </div> -->
 
 
-        <div class="barra_inferior_banner" style="background-color: #01BAFF; color:#00287A;">
+        <!-- <div class="barra_inferior_banner" style="background-color: #01BAFF; color:#00287A;">
             Curso de inglés para niños de 4 a 8 años
         </div>
         <div class="barra_inferior_banner" style="background-color: #FEC419; color: #00287A;">
             100% Online con profesor en vivo
-        </div>
+        </div> -->
 
     </div>
 
@@ -233,6 +237,16 @@
         @media (max-width: 768px) {
             .banner_principal .fondo{
                 background-image:none !important;
+                padding: 0 !important;
+                margin-bottom: 0;
+            }
+
+            .banner_principal .container{
+                max-width: 100%;
+            }
+
+            .banner_principal .persona img.personas_mob{
+                margin-top: 0;
             }
         }
     </style>
@@ -270,7 +284,7 @@
                                 id="btn_curso">Curso</a></li>
                         <li><a href="javascript:click_section('metodo')" class="i_menu menu_5 " id="btn_metodo">Método
                                 Berlitz</a></li>
-                        <li><a href="javascript:click_section('seccion_sabias_que')" class="i_menu menu_6 "
+                        <li><a href="javascript:click_section('seccion_intro_kids')" class="i_menu menu_6 "
                                 id="btn_beglobal">Beneficios</a></li>
                         <li><a href="javascript:click_section('seccion_formulario')" class="i_menu menu_9 "
                                 id="btn_registrate">Regístrate</a></li>
@@ -281,6 +295,75 @@
 
     </div>
     <!-- END MENU -->
+
+    <!-- INTRO KIDS -->
+    <section class="seccion_intro_kids" id="seccionBeneficios">
+        <div class="lienzo">
+            <div class="nube">
+                <p class="bajada">
+                    <i>En</i> <b>Berlitz,</b> <i>tu hijo</i> <b>aprende inglés jugando</b> <i>y</i>
+                    <br class="solo_dsk"><b>hablándolo</b> <i>desde la</i> <b>primera clase.</b>
+                </p>
+
+                <h2 class="titulo">
+                    <span class="linea">A los <mark>4, 5 y 6</mark> <br class="solo_mob">años</span>
+                    <span class="linea">cada <br class="solo_mob">canción,</span>
+                    <span class="linea">historia <br class="solo_mob">y dinámica</span>
+                    <span class="linea linea_inclinada">es una invitación <br class="solo_mob">natural</span>
+                    <span class="linea linea_final"><i>a</i> expresarse.</span>
+                </h2>
+
+                <img class="icono_celular" src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/img-celular.png" alt="">
+                <img class="icono_microfono" src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/img-microf.png" alt="">
+
+                <svg class="pico" viewBox="0 0 56 24" aria-hidden="true">
+                    <path d="M0 0 L18 17 Q28 26 38 17 L56 0 Z" fill="#03DFC3" />
+                </svg>
+            </div>
+
+            <p class="cierre">
+                Sus primeras palabras surgen con <b>confianza</b> y <b>curiosidad,</b>
+                <br class="solo_dsk"><b>descubriendo un mundo nuevo</b> en <b>inglés.</b>
+            </p>
+        </div>
+    </section>
+    <!-- END INTRO KIDS -->
+
+    <!-- Testimonio -->
+    <section class="seccion_testimonio testimonio_kids" id="seccionTestimonio">
+        <div class="panel">
+            <div class="contenido">
+                <div class="texto">
+                    <h2>Te presentamos <br>a Salvador,</h2>
+                    <p>actual alumno Berlitz, y a su mamá Úrsula, quien le da las herramientas necesarias para
+                        construir su futuro.
+                        <br>Escucha su testimonio. <span>¡Dale Play!</span></p>
+                </div>
+
+                <div class="video">
+                    <div class="yt-carousel" id="ytCarousel">
+                        <div class="yt-track">
+                            <div class="yt-slide d-none d-sm-block" data-video-id="dT27Mfk6HXQ">
+                                <button class="yt-poster" type="button" aria-label="Play video">
+                                    <img src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/kids_pe_caratula_testimonios.png"
+                                        alt="Video 1" loading="lazy" />
+                                    <span class="yt-play"></span>
+                                </button>
+                            </div>
+                            <div class="yt-slide d-block d-sm-none" data-video-id="hmUuQyOMxOE">
+                                <button class="yt-poster" type="button" aria-label="Play video">
+                                    <img src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/kids-caratula-mob.png"
+                                        alt="Video 1" loading="lazy" />
+                                    <span class="yt-play"></span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Testimonio Fin -->
 
 
     <!-- FORM -->
@@ -447,7 +530,7 @@
                     alt="">
             </div>
 
-            <div class="txt">
+        <!--     <div class="txt">
                 Entre los 4 y 8 años, <br> los niños
             </div>
         </div>
@@ -466,7 +549,7 @@
                         class="txt_3">
                 </div>
             </div>
-        </div>
+        </div> -->
         <div class="bola_roja">
             <img src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/kids-teens-bola-roja.png"
                 alt="">
@@ -489,67 +572,6 @@
 
 
     <!-- Grupo de Edades FIN -->
-
-    <!-- Testimonio -->
-    <!--IMAGENES DE FONDO
-     https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/kids_pe_fondo_testimonios_desktop.png
-     https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/kids_pe_fondo_testimonios_mobil.png
-     -->
-
-    <div class="container-fluid seccion_testimonio" id="seccionTestimonio"
-        style="background-image: url(https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/kidsteens-bg-testimonios.png);">
-        <div class="container">
-
-            <div class="row">
-                <div class="col-md-8">
-                    <div class="row">
-                        <div class="col-md-5">
-                            <div class="testimonio_persona">
-                                <img src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/kids_pe_caricatura_testimonio.png"
-                                    class="img-fluid d-none d-sm-block" style="max-width: 250px;" alt="">
-
-                            </div>
-                        </div>
-                        <div class="col-md-6">
-                            <div class="texto">
-                                <h2 class="mt-md-4">Te presentamos a Salvador,</h2>
-                                <p class="mb-3">actual alumno Berlitz, y a su mamá Úrsula, quien le da las herramientas
-                                    necesarias para construir su futuro.
-                                    Escucha su testimonio. <span>¡Dale Play!</span></p>
-                            </div>
-
-                        </div>
-                    </div>
-
-                </div>
-                <div class="col-md-4">
-                    <div class="yt-carousel" id="ytCarousel">
-                        <div class="yt-track">
-                            <div class="yt-slide d-none d-sm-block" data-video-id="dT27Mfk6HXQ">
-                                <button class="yt-poster" type="button" aria-label="Play video">
-                                    <img src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/kids_pe_caratula_testimonios.png"
-                                        alt="Video 1" loading="lazy" />
-                                    <span class="yt-play"></span>
-                                </button>
-                            </div>
-                            <div class="yt-slide d-block d-sm-none" data-video-id="hmUuQyOMxOE">
-                                <button class="yt-poster" type="button" aria-label="Play video">
-                                    <img src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/kids-caratula-mob.png"
-                                        alt="Video 1" loading="lazy" />
-                                    <span class="yt-play"></span>
-                                </button>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </div>
-
-    <!-- Testimonio Fin -->
-
-
 
     <!-- COMO LOGRAMOS -->
     <div class="seccion_como_logramos" id="seccionLogramos">
@@ -594,101 +616,57 @@
                 </div>
 
                 <div class="col-12">
-                    <h2>Del juego al avance real, el inglés se activa en cada clase.</h2>
+                    <h2>Cada clase lo acerca a un mundo nuevo en inglés.</h2>
                 </div>
             </div>
         </div>
 
-        <div class="cara">
-            <img src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/kidsteens-logramos-cara.png" alt="">
-            <!--cara de otra posicion : <img src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/kidsteens_sabias_que_cara.png">-->
-        </div>
+        
     </div>
     <!-- COMO LOGRAMOS FIN -->
 
     <!-- CURSO -->
-    <div class="seccion_curso" id="seccionCurso">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-3">
-                    <div class="left_side d_dsk">
-                        <div class="logo_curso">
-                            <img src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/kids_pe_logo.png"
-                                alt="" class="img-fluid w-60">
-                        </div>
-                        <div class="cursos_profesor_en_vivo">
-                            <img
-                                src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/kids_pe_profesor_en_vivo.png">
-                        </div>
-                    </div>
-                    <div class="left_side d_mob">
-                        <div class="cursos_profesor_en_vivo">
-                            <img src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/kidsteens-curso-online-mob.png"
-                                alt="" class="img-fluid w-60">
-                        </div>
-                    </div>
+    <section class="seccion_curso curso_kids" id="seccionCurso">
+        <div class="contenido">
+            <div class="marca">
+                <img class="logo" src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/kids_pe_logo.png" alt="Kids &amp; Teens, curso de inglés">
+                <img class="online" src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/kids_pe_profesor_en_vivo.png" alt="100% Online con profesor en vivo">
+            </div>
+
+            <div class="programa">
+                <h2>Un programa diseñado para ellos:</h2>
+
+                <div class="tarjetas">
+                    <article>
+                        <img src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/kids-curso-item-1.png" alt="">
+                        <p><b>Metodología inmersiva y participativa:</b> clases 100 % en inglés en las que los niños
+                            socializan con alumnos de su misma edad.</p>
+                    </article>
+                    <article>
+                        <img src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/kids-curso-item-2.png" alt="">
+                        <p><b>Herramientas didácticas y lúdicas:</b> mejoran la comprensión y retención del contenido,
+                            asegurando un aprendizaje más robusto.</p>
+                    </article>
+                    <article>
+                        <img src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/kids-curso-item-3.png" alt="">
+                        <p><b>Profesor en vivo con fluidez nativa:</b> que expone al niño desde el primer día a
+                            pronunciación, ritmo y entonación reales.</p>
+                    </article>
+                    <article>
+                        <img src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/kids-curso-item-4.png" alt="">
+                        <p><b>Feedback personalizado</b> y motivador.</p>
+                    </article>
                 </div>
-                <div class="col-lg-9">
-                    <div class="texto">
-                        <span>Un programa diseñado para ellos:</span>
-                    </div>
-                    <div class="lista_items">
-                        <div class="row">
-                            <div class="col-md-6">
-                                <article class="bottom_article last_article">
-                                    <img src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/kids-curso-item-1.png"
-                                        alt="">
-                                    <div class="texto">
-                                        <span>Metodología inmersiva y participativa:</span> clases 100 % en inglés en
-                                        las que los niños socializan con alumnos de su misma edad.
-                                    </div>
-                                </article>
-                            </div>
-                            <div class="col-md-6">
-                                <article class="bottom_article last_article">
-                                    <img src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/kids-curso-item-2.png"
-                                        alt="">
-                                    <div class="texto">
-                                        <span>Herramientas didácticas y lúdicas:</span> mejoran la comprensión y
-                                        retención del contenido, asegurando un aprendizaje más robusto.
-                                    </div>
-                                </article>
-                            </div>
-                            <div class="col-md-6">
-                                <article class="bottom_article last_article">
-                                    <img src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/kids-curso-item-3.png"
-                                        alt="">
-                                    <div class="texto">
-                                        <span>Profesor en vivo con fluidez nativa:</span> que expone al niño desde el
-                                        primer día a pronunciación, ritmo y entonación reales.
-                                    </div>
-                                </article>
-                            </div>
-                            <div class="col-md-6">
-                                <article class="bottom_article last_article">
-                                    <img src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/kids-curso-item-4.png"
-                                        alt="">
-                                    <div class="texto">
-                                        <span>Feedback personalizado</span> y motivador.
-                                    </div>
-                                </article>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="texto">
-                        <span>Más que un curso de inglés, una habilidad que crece con ellos.</span>
-                    </div>
+
+                <div class="cierre">
+                    <p>Más que un curso de inglés, una <strong>habilidad</strong> que crece con ellos.</p>
+                    <a href="javascript:click_section('seccion_formulario')">
+                        <img src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/cta.png" alt="Regístralo hoy">
+                    </a>
                 </div>
             </div>
         </div>
-        <div class="col-lg-12">
-            <a href="javascript:click_section('seccion_formulario')">
-                <img src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/btn-kids-pe.png"
-                    class="img-fluid  mx-auto" alt="" style="max-width: 280px;">
-            </a>
-        </div>
-    </div>
-    </div>
+    </section>
     <!-- CURSO FIN -->
 
 
@@ -794,7 +772,7 @@
  https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/SAB%C3%8DAS%20QU%C3%89%20(2).png
  https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/SAB%C3%8DAS%20QU%C3%89%20(3).png
  -->
-    <section class="seccion_sabias_que">
+    <!-- <section class="seccion_sabias_que">
 
         <div class="container">
             <div class="row align-items-start">
@@ -816,16 +794,16 @@
                         <img src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/kids_frase.png"
                             alt="">
                     </div>
-                </div>
+                </div> -->
 
-                <div class="col-12 col-md-8">
+                <!-- <div class="col-12 col-md-8">
 
                     <h2>
                         Beneficios de aprender inglés desde temprana edad:
-                    </h2>
+                    </h2> -->
 
                     <!-- CARTILLAS -->
-                    <div class="lista_cards">
+                    <!-- <div class="lista_cards">
                         <div class="row d-none d-md-flex ">
 
                             <div class="col-md-4">
@@ -872,11 +850,11 @@
                             </div>
 
                         </div>
-                    </div>
+                    </div> -->
 
 
                     <!-- MOBILE: CARRUSEL -->
-                    <div class="d-md-none sabias-que-carousel">
+         <!--            <div class="d-md-none sabias-que-carousel">
                         <div id="sabiasQueCarousel" class="carousel slide">
 
                             <div class="carousel-inner">
@@ -934,7 +912,7 @@
 
                             </div>
 
-                            <!-- INDICADORES -->
+                            
                             <div class="carousel-indicators sabias-que-indicators">
                                 <button type="button" data-bs-target="#sabiasQueCarousel" data-bs-slide-to="0"
                                     class="active"></button>
@@ -956,11 +934,11 @@
             <img
                 src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/kidsteens_sabias_que_cara.png">
         </div>
-    </section>
+    </section> -->
     <!-- END SABIAS QUE -->
 
 
-    <div class="container-fluid p-0 m-0">
+   <!--  <div class="container-fluid p-0 m-0">
         <div class="row g-0 m-0">
             <div class="col-12 p-0 m-0">
 
@@ -974,7 +952,7 @@
             </div>
         </div>
     </div>
-
+ -->
 
 
 
