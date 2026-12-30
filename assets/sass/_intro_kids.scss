@@ -74,7 +74,7 @@
 
 .seccion_intro_kids .titulo .linea_inclinada {
   font-family: 'IBMPlexSans-MediumItalic';
-  transform: rotate(-4deg);
+  rotate: -4deg;
 }
 
 .seccion_intro_kids .titulo .linea_final {
@@ -179,14 +179,14 @@
     width: 21.8cqw;
     left: 2cqw;
     top: 44.4cqw;
-    transform: rotate(-36deg);
+    rotate: -36deg;
   }
 
   .seccion_intro_kids .icono_celular {
     width: 16.5cqw;
     left: 80cqw;
     top: 67.5cqw;
-    transform: rotate(25deg);
+    rotate: 25deg;
   }
 
   .seccion_intro_kids .pico {

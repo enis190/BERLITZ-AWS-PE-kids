@@ -372,6 +372,13 @@ function click_formulario() {
 
 
 function click_section(v_section) {
+    // En desktop el formulario es una columna fija: ya esta visible, solo se enfoca
+    var $destino = $("." + v_section);
+    if (v_section === 'seccion_formulario' && $destino.css('position') === 'fixed') {
+        $destino.find('input:visible, select:visible').first().trigger('focus');
+        return;
+    }
+
     $('html, body').scrollTop($("."+v_section).offset().top - 70);
     $("#btn-menu-xs-cerrar").click();
 }
