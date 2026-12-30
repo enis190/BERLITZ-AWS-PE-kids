@@ -5695,6 +5695,11 @@ form #form___telefono___prefijo1-3dea179a-7681-484f-b602-b05804566e69_5325 {
     right: calc(var(--form-lateral-w) + 25px);
   }
 
+  /* Al terminar el formulario (Terminos y pie) pasa al borde derecho */
+  .c-subir.al_borde {
+    right: 25px;
+  }
+
   /* Columnas de Bootstrap: dependen de la pantalla, aqui se apilan segun el
      espacio que deja el formulario */
   @container main (max-width: 767px) {

@@ -5,6 +5,7 @@ var tel = '955099599';
 $(document).ready(function () {
     $(".jm-loadingpage").fadeOut("slow");
     menuEstatico();
+    botonSubir();
 });
 
 /**HEADER */
@@ -407,4 +408,22 @@ function menuEstatico(){
     });
 }
 
+// Boton de subir: oculto mientras se ve el banner; al lado del formulario
+// durante el contenido y en el borde derecho cuando el formulario ya termino
+function botonSubir() {
+    const boton = document.querySelector(".c-subir");
+    const banner = document.querySelector(".banner_kids");
+    const form = document.querySelector(".seccion_formulario");
+    if (!boton || !banner || !form) return;
 
+    function actualizar() {
+        const altoBoton = 140; // separacion inferior + alto del boton
+        boton.classList.toggle("active", banner.getBoundingClientRect().bottom <= 0);
+        boton.classList.toggle("al_borde", form.getBoundingClientRect().bottom <= window.innerHeight - altoBoton);
+    }
+
+    window.addEventListener("scroll", actualizar, { passive: true });
+    window.addEventListener("resize", actualizar);
+    window.addEventListener("load", actualizar);
+    actualizar();
+}
