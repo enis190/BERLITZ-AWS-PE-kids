@@ -85,14 +85,14 @@
   }
 }
 
-@media (max-width: 991px) {
+@container main (max-width: 991px) {
   .testimonio_kids h2 {
     font-size: 40px;
     line-height: 40px;
   }
 }
 
-@media (max-width: 767px) {
+@container main (max-width: 767px) {
   .testimonio_kids .panel {
     padding: 40px 20px;
     border-radius: 40px 40px 0 0;

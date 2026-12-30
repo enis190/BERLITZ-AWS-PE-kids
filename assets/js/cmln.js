@@ -372,10 +372,17 @@ function click_formulario() {
 
 
 function click_section(v_section) {
-    // En desktop el formulario es una columna fija: ya esta visible, solo se enfoca
+    // Tablet y escritorio: el formulario es una columna que acompana el scroll.
+    // Si no esta a la vista se baja hasta el; despues se enfoca el primer campo
     var $destino = $("." + v_section);
-    if (v_section === 'seccion_formulario' && $destino.css('position') === 'fixed') {
-        $destino.find('input:visible, select:visible').first().trigger('focus');
+    if (v_section === 'seccion_formulario' && $destino.css('position') === 'sticky') {
+        var caja = $destino[0].getBoundingClientRect();
+        if (caja.top > 100 || caja.bottom < window.innerHeight * 0.8) {
+            $('html, body').scrollTop($('.layout_form').offset().top - (parseInt($destino.css('top'), 10) || 0));
+        }
+        var campo = $destino.find('input:visible, select:visible')[0];
+        if (campo) campo.focus({ preventScroll: true });
+        $("#btn-menu-xs-cerrar").click();
         return;
     }
 
